@@ -13,7 +13,7 @@ const ROLES = [
       "Designed the operating structure, service standards, and sales approach for an in-house paid media service for franchise partners."],
     story: [
       "Getting 200+ elite entrepreneurs on the same page, with the support they deserve, is no easy task. I build the processes and training that help our franchise partners and our brand thrive.",
-      "We’re a small team that makes a big impact. Just four of us support 200+ locations. Each of us works with more than 30 owners, helping them grow their business and lead their own teams.",
+      "We’re a small team that makes a big impact. Just four of us support 200+ locations. Each of us works with more than 30 owners, some with multiple locations, helping them grow their business and lead their own teams.",
       "I’m the conduit between executive leadership and the consultants who carry our decisions to the field. I develop and equip that team, and I stay close to our partners by:",
       ["Advising owners myself as a franchise business consultant","Speaking on stage at our annual World Conference","Leading monthly and quarterly brand-wide trainings","Building new processes, from client experience and financial forecasting to sales and marketing"]], audio: "" },
 
@@ -50,6 +50,7 @@ const ROLES = [
     facts: [
       "Oversee sales, marketing, and training from presale through handoff to ongoing operations.",
       "Build the processes, assets, and courses behind the 60-day program, including a five-week client experience roadmap for coaches.",
+      "Contribute to site selection, vendor selection and management, and construction and training schedules for new locations and their employees.",
       "Created the playbook for the teams we send to openings, and lead their rollout.",
       "Turn partner feedback, customer service surveys, and performance data from each launch into standardized playbooks and training."],
     story: [
@@ -74,7 +75,7 @@ const ROLES = [
     facts: [
       "Reported directly to the founder and CEO, and led government relations with California regulators and municipal officials.",
       "Represented Haven at dozens of city council sessions and worked with officials on zoning, licensing, and compliance.",
-      "Led fundraising and philanthropy, raising and donating more than $80,000 over three years to charities in the cities where Haven operated.",
+      "Led fundraising and philanthropy, raising and donating more than $100,000 over three years to charities in the cities where Haven operated.",
       "Haven passed all scheduled and unannounced regulatory audits with zero violations."],
     story: [
       "A city doesn’t give an operating license to a company it doesn’t trust. When 15–20 applicants want the same opportunity, the relationship matters as much as the paperwork.",
@@ -89,10 +90,9 @@ const ROLES = [
       "Created a rebate program that rewarded performance across 25+ active vendors."],
     story: [
       "The best vendor deals make both sides stronger.",
-      "We were negotiating in one of the most heavily regulated and heavily taxed industries in the country, where many of the taxes hit revenue, not profit. There, how you structure a deal matters as much as the price.",
-      "So I got creative. I built a program that turned vendor rebates into marketing revenue for our marketing company and rewarded the brands that performed. Our vendors had a reason to keep investing in us, and it all contributed to a product margin of more than 60%."], audio: "" },
+      "I negotiated contracts worth millions of dollars a year with leading brands. I also built a rebate program that rewarded the brands that performed. Vendors had a reason to keep investing in us, and it contributed to a product margin of more than 60%."], audio: "" },
 
-  { id: "two-maids", tone: "sage", short: "clients in a business I helped open",
+  { id: "two-maids", tone: "sage", short: "clients in a business I opened from zero",
     org: "Two Maids & A Mop", title: "Partner and Operations Manager", dates: "March 2018–March 2020",
     fig: "0 to 520+", figLabel: "clients, through digital and local marketing",
     note: "Anaheim, CA",
